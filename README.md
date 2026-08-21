@@ -43,6 +43,8 @@
 - [python-markdownify](https://github.com/matthewwithanm/python-markdownify)
 - [@liam-hq/schema](https://github.com/liam-hq/liam)
 - [@liam-hq/erd-core](https://github.com/liam-hq/liam)
+- [react-simple-icons](https://github.com/icons-pack/react-simple-icons)
+- [react-day-picker](https://github.com/gpbl/react-day-picker)
 - [@storybook/addon-queryparams](https://github.com/storybookjs/addon-queryparams)
 - [storycap](https://github.com/reg-viz/storycap/)
 - [vscode-material-icon-theme](https://github.com/material-extensions/vscode-material-icon-theme)
