@@ -45,13 +45,19 @@
 - [@liam-hq/erd-core](https://github.com/liam-hq/liam)
 - [react-simple-icons](https://github.com/icons-pack/react-simple-icons)
 - [react-day-picker](https://github.com/gpbl/react-day-picker)
+- [stagehand](https://github.com/browserbase/stagehand)
 - [@storybook/addon-queryparams](https://github.com/storybookjs/addon-queryparams)
 - [storycap](https://github.com/reg-viz/storycap/)
 - [vscode-material-icon-theme](https://github.com/material-extensions/vscode-material-icon-theme)
 - [aws-sdk-js-v3](https://github.com/aws/aws-sdk-js-v3)
 
+
 ### Contributing
 
+- [react-router](https://github.com/remix-run/react-router)
+- [nmap](https://github.com/nmap/nmap)
+- [nmap-vulners](https://github.com/vulnersCom/nmap-vulners)
+- [lucide-react](https://github.com/lucide-icons/lucide)
 - [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action/)
 - [drizzle-orm](https://github.com/drizzle-team/drizzle-orm)
 
