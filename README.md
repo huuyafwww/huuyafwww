@@ -14,12 +14,14 @@
 ### Contributes
 
 - [pnpm](https://github.com/pnpm/pnpm)
+- [react-router](https://github.com/remix-run/react-router)
 - [oxc](https://github.com/oxc-project/oxc)
 - [nmap](https://github.com/nmap/nmap)
 - [syft](https://github.com/anchore/syft)
 - [lucide-react](https://github.com/lucide-icons/lucide)
 - [wappalyzergo](https://github.com/projectdiscovery/wappalyzergo)
 - [sqlalchemy](https://github.com/sqlalchemy/sqlalchemy)
+- [tailwindcss](https://github.com/tailwindlabs/tailwindcss)
 - [urql](https://github.com/urql-graphql/urql)
 - [react-simple-icons](https://github.com/icons-pack/react-simple-icons)
 - [react-day-picker](https://github.com/gpbl/react-day-picker)
@@ -31,16 +33,13 @@
 - [python-markdownify](https://github.com/matthewwithanm/python-markdownify)
 - [@liam-hq/schema](https://github.com/liam-hq/liam)
 - [@liam-hq/erd-core](https://github.com/liam-hq/liam)
-- [@storybook/addon-queryparams](https://github.com/storybookjs/addon-queryparams)
+- [@storybook/addon-queryparams](https://github.com/storybook-community/addon-queryparams)
 - [storycap](https://github.com/reg-viz/storycap/)
 - [vscode-material-icon-theme](https://github.com/material-extensions/vscode-material-icon-theme)
 - [aws-sdk-js-v3](https://github.com/aws/aws-sdk-js-v3)
 
 ### Contributing
 
-- [react-router](https://github.com/remix-run/react-router)
-- [tailwindcss](https://github.com/tailwindlabs/tailwindcss)
-- [HTTPArchive/wappalyzer](https://github.com/HTTPArchive/wappalyzer)
 - [go-cve-dictionary](https://github.com/vulsio/go-cve-dictionary)
 - [nmap-vulners](https://github.com/vulnersCom/nmap-vulners)
 - [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action/)
